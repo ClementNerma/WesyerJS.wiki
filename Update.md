@@ -35,3 +35,11 @@ If you want to update one module, use this command :
 ```
 wy update <module-name> --no-core
 ```
+
+For multiple modules (but not all), use :
+
+```
+wy update <module1> <module2> <module3> --no-core
+```
+
+(separate modules' name by spaces)
